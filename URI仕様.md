@@ -1,18 +1,17 @@
 ## Front-end URI
 
-### 一般ユーザ
+### 一般ユーザページ
 
 | ページ           | URI          |
 | ---------------- | ------------ |
 | トップページ     | /            |
 | ログイン         | /login       |
-| マイページ(カレンダー) | /mypage |
-| プロフィール編集 | /mypage/profile |
-| カレンダーへ投稿 | /mypage/submit |
-| カレンダー    | /calender     |
-| エラーページ     | /error            |
+| プロフィール編集 | /profile |
+| 過去を復元（記録一覧） | /stamps |
+| 記録を追加    | /stamps/new     |
+| 記録の詳細ページ    | /stamps/${stamp_id}     |
 
-### 管理者
+### 管理者ページ
 
 | ページ       | URI                          |
 | ------------ | ---------------------------- |
@@ -21,3 +20,4 @@
 | ユーザ作成   | /admin/users/new             |
 | ユーザ詳細   | /admin/users/${user_id}      |
 | ユーザ編集   | /admin/users/${user_id}/edit |
+
